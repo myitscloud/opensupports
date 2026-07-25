@@ -63,7 +63,7 @@
     "webpack": "^4.34.0",
     "webpack-bundle-analyzer": "^3.3.2",
     "webpack-cli": "^3.3.4",
-    "webpack-dev-server": "^3.7.1",
+    "webpack-dev-server": "^5.2.6",
     "webpack-import-glob": "^2.0.0"
   },
   "dependencies": {
